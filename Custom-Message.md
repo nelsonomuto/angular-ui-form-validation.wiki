@@ -9,3 +9,5 @@ You use this by passing in an object with a message property whose value is the 
       validation-min-length="{ value: 5, message: 'min length custom error message' }"  
     />
 ```
+
+See plunker for a live demo: http://plnkr.co/edit/jaBKpF?p=preview
