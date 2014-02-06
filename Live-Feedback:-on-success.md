@@ -1,4 +1,4 @@
-**success** is a property of the validation type object.
+**success** is an optional property of the validation type object.
 
 assign a function with the following signature:
 ```javascript
