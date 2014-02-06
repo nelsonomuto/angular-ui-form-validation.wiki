@@ -6,14 +6,14 @@ function(value, validationAttributeValue, $element, model, ngModelController, $s
  //TODO: perform your on success action here
 }
 
-        {
-            customValidationAttribute: 'validationConfirmPassword',
-            success: function(value, validationAttributeValue, $element, model, ngModelController, $scope){
-                 $element.addClass('PasswordSuccessCls');
-            },
-            errorMessage: 'Passwords do not match.',
-            validator: function (errorMessageElement, val, attr, element, model, modelCtrl) {
-                return model.password.trimRight() === element.val().trimRight();
-            }
-         }
+{
+    customValidationAttribute: 'validationConfirmPassword',
+    success: function(value, validationAttributeValue, $element, model, ngModelController, $scope){
+        $element.addClass('PasswordSuccessCls');
+    },
+    errorMessage: 'Passwords do not match.',
+    validator: function (errorMessageElement, val, attr, element, model, modelCtrl) {
+         return model.password.trimRight() === element.val().trimRight();
+    }
+}
 ```
