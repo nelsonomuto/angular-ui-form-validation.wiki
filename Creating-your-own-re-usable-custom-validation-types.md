@@ -1,5 +1,7 @@
 To create your own re-usable validation types within your project source follow these simple 4 steps after angular-ui-form-validation is installed.
 
+[See Video ](https://www.youtube.com/watch?v=R-5loy9X6KE&feature=youtu.be)
+
 ##Step One
 Create a javascript file and place it anywhere appropriate to you within your source, I recommend in the directory you have your directives stored.
 ##Step Two
