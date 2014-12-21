@@ -1,8 +1,8 @@
 To ensure that confirm password works make sure you specify the id of the password field as the value of **passwordFieldId** attribute of the input field for confirm password.
 
-Here is a [live example](http://plnkr.co/edit/cJToWi?p=preview)
+Here is a [live example in a plunker](http://plnkr.co/edit/cJToWi?p=preview)
 
-Example:
+Usage Example:
 
 
      <label for="password">Password</label>
