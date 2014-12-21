@@ -9,6 +9,9 @@ Example:
 
     <label for="confirmPassword">Confirm Password</label>
     <input type="text" id="confirmPassword" name="confirmPassword" passwordFieldId="password" 
-       ng-model="user.confirmPassword"/>
+       ng-model="user.confirmPassword" 
+       validation-confirm-password="true" 
+       validation-field-required="true"
+    />
 
 
