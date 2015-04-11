@@ -23,3 +23,7 @@ In an app config block, simply inject the myValidationsProvider and add your arr
          }
        ]);
     });
+
+By passing in the model, model controller, scope, directive attribute(rawAttr), etc. Your validator function will have access to all the variables pertinent to ensuring maximum flexibility.
+The signature for the validator function is shown below:
+    function (errorMessageElement, val, attr, $element, model, ngModelController, $scope, rawAttr) {}
